@@ -1,1 +1,1 @@
-# appium-browserstack-demo
+Appium tests on BrowserStack
